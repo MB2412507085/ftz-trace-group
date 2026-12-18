@@ -1,0 +1,18 @@
+{
+  "name": "ftz-trace-chain",
+  "version": "1.0.0",
+  "description": "FTZ cross-border traceability consortium chain - original implementation",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "node:manufacturer": "node index.js --role manufacturer --p2p 4101 --api 5101",
+    "node:logistics": "node index.js --role logistics --p2p 4102 --api 5102 --peers 127.0.0.1:4101",
+    "node:broker": "node index.js --role broker --p2p 4103 --api 5103 --peers 127.0.0.1:4101,127.0.0.1:4102",
+    "node:customs": "node index.js --role customs --p2p 4104 --api 5104 --peers 127.0.0.1:4101,127.0.0.1:4102,127.0.0.1:4103",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
