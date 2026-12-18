@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+.idea/
+.vscode/
+.env
+.env.*
+*.bak
+# runtime data
+data/
+uploads/
+keys/
