@@ -1,7 +1,7 @@
 <template>
   <aside class="sidebar">
     <div class="brand">
-      <div class="brand-logo">链</div>
+      <img src="/sanya-logo.png" alt="三亚学院" class="brand-logo-img" />
       <div>
         <div class="brand-title">自贸港溯源链</div>
         <div class="brand-sub">跨境商品溯源与存证平台</div>
