@@ -1,0 +1,277 @@
+:root {
+  --el-color-primary: #2563eb;
+  --app-text: #0f172a;
+  --app-muted: #64748b;
+  --app-border: rgba(15, 23, 42, 0.08);
+  --app-card: rgba(255, 255, 255, 0.92);
+  --app-shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
+  --app-radius: 14px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: radial-gradient(circle at 12% 8%, #eef4ff 0%, #f5f7fb 45%, #f2f4f8 100%);
+  color: var(--app-text);
+}
+
+*::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+}
+
+.page-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.page-title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.page-sub {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--app-muted);
+}
+
+.mb {
+  margin-bottom: 14px;
+}
+
+.mt {
+  margin-top: 16px;
+}
+
+.card-title {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.mono {
+  font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  word-break: break-all;
+  font-size: 12px;
+}
+
+.node-card {
+  border-radius: var(--app-radius);
+  border: 1px solid var(--app-border);
+  background: var(--app-card);
+  margin-bottom: 14px;
+  box-shadow: var(--app-shadow);
+}
+
+.node-card.offline {
+  opacity: 0.65;
+}
+
+.node-card.invalid {
+  border-color: #ef4444;
+}
+
+.node-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.node-name {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.node-role {
+  font-size: 12px;
+  color: var(--app-muted);
+  margin-top: 2px;
+}
+
+.node-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: var(--app-muted);
+}
+
+.stat-value {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.hash-line {
+  font-size: 12px;
+  color: var(--app-muted);
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.node-foot {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--app-border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: var(--app-muted);
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  color: #e2e8f0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.brand-logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #38bdf8, #6366f1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.brand-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.brand-sub {
+  font-size: 11px;
+  color: #94a3b8;
+  margin-top: 2px;
+  white-space: nowrap;
+}
+
+.sidebar .el-menu {
+  flex: 1;
+  background: transparent;
+  border-right: none;
+  padding: 10px;
+}
+
+.sidebar .el-menu-item {
+  height: 42px;
+  line-height: 42px;
+  border-radius: 9px;
+  margin-bottom: 4px;
+  color: #cbd5e1;
+  font-size: 13.5px;
+}
+
+.sidebar .el-menu-item:hover {
+  background: rgba(255, 255, 255, 0.07);
+  color: #fff;
+}
+
+.sidebar .el-menu-item.is-active {
+  background: rgba(59, 130, 246, 0.28);
+  color: #93c5fd;
+  font-weight: 600;
+}
+
+.sidebar-foot {
+  padding: 14px 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 12px;
+  color: #94a3b8;
+  cursor: pointer;
+}
+
+.dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+
+.dot.on {
+  background: #22c55e;
+}
+
+.dot.off {
+  background: #ef4444;
+}
+
+.demo-result {
+  margin-top: 14px;
+}
+
+.timeline-item {
+  padding-bottom: 6px;
+}
+
+.timeline-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.timeline-stage {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.timeline-meta {
+  font-size: 12px;
+  color: var(--app-muted);
+  margin-top: 4px;
+  line-height: 1.7;
+}
+
+.page-fade-enter-active,
+.page-fade-leave-active {
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.page-fade-enter-from {
+  opacity: 0;
+  transform: translateY(6px);
+}
+
+.page-fade-leave-to {
+  opacity: 0;
+}
